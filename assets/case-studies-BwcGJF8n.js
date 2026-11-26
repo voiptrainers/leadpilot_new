@@ -1,0 +1,1 @@
+import{t as e}from"./Sections-CKiM0wcY.js";import{n as t,t as n}from"./Extra-DeQolZPK.js";import{i as r}from"./index-znwOZ2zD.js";var i=r(),a=()=>(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(t,{title:`Case Studies`,sub:`Real results from trainers, brands and agencies growing with LeadPilots.`}),(0,i.jsx)(n,{}),(0,i.jsx)(e,{})]});export{a as component};

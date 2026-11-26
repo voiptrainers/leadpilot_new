@@ -1,0 +1,1 @@
+import{a as e,o as t}from"./Sections-CKiM0wcY.js";import{i as n}from"./index-znwOZ2zD.js";var r=n(),i=()=>(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(e,{}),(0,r.jsx)(t,{})]});export{i as component};
